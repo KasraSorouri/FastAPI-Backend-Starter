@@ -1,0 +1,10 @@
+[MASTER]
+extension-pkg-whitelist=lvmic
+
+
+[MASTER]
+init-hook='import sys; sys.path.append("/home/casra/Coding/AI-Tutor/AI-Tutor-Backend/.myAPI/lib/python3.11/site-packages")'
+
+
+[MESSAGES CONTROL]
+disable=missing-docstring,missing-class-docstring,missing-function-docstring,missing-module-docstring
